@@ -1,4 +1,4 @@
-# 📊 Data Science Notes | TRAI Academy
+# 📊 Data Science Notes | TRAI
 
 This repository contains my notes, assignments, and hands-on exercises completed during the **Data Science Training** at **Türkiye Yapay Zeka Akademisi (TRAI Academy)**.
 
